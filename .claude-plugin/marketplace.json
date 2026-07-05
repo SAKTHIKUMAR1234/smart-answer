@@ -1,0 +1,15 @@
+{
+  "name": "smart-answer",
+  "owner": {
+    "name": "sakthi"
+  },
+  "plugins": [
+    {
+      "name": "smart-answer",
+      "version": "0.2.0",
+      "description": "Smart Answer mode — high-signal, low-noise AI replies (answer-first, minimal words, plain language), plus C3 orchestration: on requests arriving via C3/Telegram it makes the main thread spawn a background sub-agent loaded with the matching skills and only orchestrate + monitor.",
+      "category": "productivity",
+      "source": "./"
+    }
+  ]
+}

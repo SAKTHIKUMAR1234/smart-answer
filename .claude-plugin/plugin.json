@@ -1,0 +1,9 @@
+{
+  "name": "smart-answer",
+  "version": "0.2.0",
+  "description": "Smart Answer mode — shapes AI agent replies to be high-signal and low-noise: answer-first, minimal words, maximum content, plain human-readable language. Injects a style directive on every user prompt, and — when a request arrives via C3/Telegram — an additional C3 orchestration directive that makes the main thread spawn a background sub-agent (loaded with the matching skills) to do the work while it only orchestrates and monitors.",
+  "author": {
+    "name": "sakthi"
+  },
+  "hooks": "./hooks/hooks.json"
+}
