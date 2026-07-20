@@ -1,7 +1,7 @@
 {
   "name": "smart-answer",
   "version": "0.2.0",
-  "description": "Smart Answer mode — shapes AI agent replies to be high-signal and low-noise: answer-first, minimal words, maximum content, plain human-readable language. Injects a style directive on every user prompt, and — when a request arrives via C3/Telegram — an additional C3 orchestration directive that makes the main thread spawn a background sub-agent (loaded with the matching skills) to do the work while it only orchestrates and monitors.",
+  "description": "Smart Answer mode — shapes AI agent replies to be high-signal and low-noise: answer-first, minimal words, maximum content, plain human-readable language. Injects three directives via one UserPromptSubmit hook: (1) Smart Answer style on every prompt; (2) Brain Router on every prompt — the main session acts as manager only, dispatching background sub-agents whose model is chosen by task type (fable for judgment/architecture, opus for coding, sonnet for research and bulk reading) with a reviewer/fixer quality loop; (3) when a request arrives via C3/Telegram, an additional C3 orchestration directive that spawns a background sub-agent loaded with the matching skills.",
   "author": {
     "name": "sakthi"
   },
